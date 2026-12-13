@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RPM Development</title>
+<meta name="description" content="RPM package development and packaging sources">
+<style>
+:root{--bg:#0f1419;--fg:#e6e9ed;--muted:#9aa5b1;--card:#171e26;--line:#26303b;--accent:#4da3ff}
+@media (prefers-color-scheme: light){:root{--bg:#f7f8fa;--fg:#1a2129;--muted:#5b6671;--card:#fff;--line:#dde2e8;--accent:#0b63c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:64px 16px}
+h1{font-size:2rem;margin:0 0 4px}
+.tag{color:var(--muted);margin:0 0 32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin:0 0 16px}
+.card h2{font-size:1.05rem;margin:0 0 6px}
+.card p{margin:0;color:var(--muted)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+footer{margin-top:40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>RPM Development</h1>
+<p class="tag">Spec files and packaging for RPM-based distributions</p>
+<div class="card"><h2>Source</h2><p>All packages and specs live in the <a href="https://github.com/rpm-devel">rpm-devel GitHub organization</a>.</p></div>
+<div class="card"><h2>Builds</h2><p>Package builds run on <a href="https://casjay.cc">casjay.cc</a> (Jenkins), which is open for anonymous read access.</p></div>
+<footer>Maintained by <a href="https://github.com/casjay">casjay</a>.</footer>
+</main>
+</body>
+</html>
